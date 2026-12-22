@@ -45,7 +45,7 @@
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mantoku333&custom_title=Mantoku's%20GitHub%20Activity&bg_color=0d1117&color=58a6ff&line=58a6ff&point=58a6ff&area=true&hide_border=true" />
+  <img src="https://raw.githubusercontent.com/mantoku333/mantoku333/night-city/night-city.svg" width="100%" alt="NIGHT CITY — Mantoku’s GitHub contributions over the last 30 days" />
 </div>
 
 

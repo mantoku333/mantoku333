@@ -1,0 +1,45 @@
+name: Night City
+on:
+  schedule:
+    - cron: '2-59/5 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/night-city.yml'
+      - 'scripts/night_city.py'
+
+permissions:
+  contents: write
+concurrency: night-city
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Render the last 30 days
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PROFILE: ${{ github.repository_owner }}
+        run: python3 scripts/night_city.py
+      - uses: actions/checkout@v4
+        with:
+          ref: night-city
+          path: published
+      - name: Publish changed artwork
+        working-directory: published
+        run: |
+          cp ../assets/night-city.svg night-city.svg
+          git add -- night-city.svg
+          if git diff --cached --quiet; then
+            echo "No changes to the skyline."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh Night City"
+          git push origin HEAD:night-city
