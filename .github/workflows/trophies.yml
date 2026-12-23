@@ -31,7 +31,8 @@ jobs:
           deno-version: v2.x
       - name: Render with GitHub Profile Trophy
         env:
-          GH_TOKEN: ${{ github.token }}
-        run: deno run --no-remote --allow-net=api.github.com --allow-env=GH_TOKEN --allow-write=trophies.svg scripts/trophies.ts "${{ github.repository_owner }}"
+          GH_TOKEN: ${{ secrets.TROPHY_READ_TOKEN || github.token }}
+          PRIVATE_COUNTS: ${{ secrets.TROPHY_READ_TOKEN == '' && vars.TROPHY_PRIVATE_COUNTS || '' }}
+        run: deno run --no-remote --allow-net=api.github.com --allow-env=GH_TOKEN,PRIVATE_COUNTS --allow-write=trophies.svg scripts/trophies.ts "${{ github.repository_owner }}"
       - name: Publish only changed trophies
         run: bash scripts/publish-trophies.sh
