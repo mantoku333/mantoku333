@@ -12,17 +12,7 @@
   </a>
 </p>
 
-## 🌟 **About Me**
-
-### 👋 **Hi, I'm Mantoku!**
-🚀 **Aspiring Game Programmer** | Class of 2027
-
-- 🎂 **Age:** 20
-- 🌍 **Location:** Hyogo, Japan 🇯🇵
-- 🎓 **School:** HAL Osaka (Game 4-Year Course)
-- 🎯 **Goal:** Creating immersive gaming experiences
-
- <div align="left">
+<div align="left">
 
   <a href="mailto:mantoku714@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
