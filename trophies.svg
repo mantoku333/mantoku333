@@ -24,7 +24,7 @@
             height="114"
             stroke="#e1e4e8"
             fill="#0d1117"
-            stroke-opacity="1"
+            stroke-opacity="0"
             fill-opacity="1"
           />
           
@@ -104,7 +104,7 @@
             height="114"
             stroke="#e1e4e8"
             fill="#0d1117"
-            stroke-opacity="1"
+            stroke-opacity="0"
             fill-opacity="1"
           />
           
@@ -161,7 +161,7 @@ Created by potrace 1.15, written by Peter Selinger 2001-2017
         width: 0px;
       }
       to {
-        width: 41.120000000000005px;
+        width: 41.36px;
       }
     }
     #Commits-rank-progress{
@@ -205,7 +205,7 @@ Created by potrace 1.15, written by Peter Selinger 2001-2017
             height="114"
             stroke="#e1e4e8"
             fill="#0d1117"
-            stroke-opacity="1"
+            stroke-opacity="0"
             fill-opacity="1"
           />
           
@@ -315,7 +315,7 @@ Created by potrace 1.15, written by Peter Selinger 2001-2017
             height="114"
             stroke="#e1e4e8"
             fill="#0d1117"
-            stroke-opacity="1"
+            stroke-opacity="0"
             fill-opacity="1"
           />
           
@@ -395,7 +395,7 @@ Created by potrace 1.15, written by Peter Selinger 2001-2017
             height="114"
             stroke="#e1e4e8"
             fill="#0d1117"
-            stroke-opacity="1"
+            stroke-opacity="0"
             fill-opacity="1"
           />
           
@@ -475,7 +475,7 @@ Created by potrace 1.15, written by Peter Selinger 2001-2017
             height="114"
             stroke="#e1e4e8"
             fill="#0d1117"
-            stroke-opacity="1"
+            stroke-opacity="0"
             fill-opacity="1"
           />
           
