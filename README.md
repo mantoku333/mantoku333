@@ -3,7 +3,7 @@
 </div>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mantoku333/mantoku333/refs/heads/trophies/header.svg?v=ide-rider" width="100%" alt="Mantoku · Client Engineer · HAL Osaka Class of 2027 · Hyogo 🇯🇵 · C++, C# · Unreal, Unity · VSCode, Rider · Contact: mantoku714@gmail.com" />
+  <img src="https://raw.githubusercontent.com/mantoku333/mantoku333/trophies/header.svg?v=81fd9d53" width="100%" alt="Mantoku · Client Engineer · HAL Osaka Class of 2027 · Hyogo 🇯🇵 · C++, C# · Unreal, Unity · VSCode, Rider · Contact: mantoku714@gmail.com" />
 </p>
 
 <p align="center">
