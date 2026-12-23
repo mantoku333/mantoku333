@@ -8,6 +8,7 @@ on:
     paths:
       - .github/workflows/trophies.yml
       - scripts/trophies.ts
+      - scripts/publish-trophies.sh
 
 permissions:
   contents: write
@@ -33,20 +34,4 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: deno run --no-remote --allow-net=api.github.com --allow-env=GH_TOKEN --allow-write=trophies.svg scripts/trophies.ts "${{ github.repository_owner }}"
       - name: Publish only changed trophies
-        run: |
-          python -c 'import xml.etree.ElementTree as ET; ET.parse("trophies.svg")'
-          mv trophies.svg "$RUNNER_TEMP/rendered.svg"
-          if git ls-remote --exit-code --heads origin trophies; then
-            git fetch --depth=1 origin refs/heads/trophies
-            git checkout -B trophies FETCH_HEAD
-          else
-            git checkout --orphan trophies
-            git read-tree --empty
-          fi
-          cp "$RUNNER_TEMP/rendered.svg" trophies.svg
-          git add trophies.svg
-          if git diff --cached --quiet; then exit 0; fi
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m 'Refresh GitHub Profile Trophy'
-          git push origin HEAD:trophies
+        run: bash scripts/publish-trophies.sh
