@@ -18,7 +18,7 @@ jobs:
     timeout-minutes: 4
     steps:
       - name: Render contribution history and skyline
-        uses: mantoku333/github-night-city@419c5a30e4eef4511ad5cfe3bce340ddf001457a
+        uses: mantoku333/github-night-city@e55eee038f3a8dae70dd0828b5b560acbc803c70
       - uses: actions/checkout@v4
         with:
           ref: night-city
