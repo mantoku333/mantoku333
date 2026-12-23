@@ -12,6 +12,12 @@
   </a>
 </p>
 
+<p align="center">
+  <a href="https://steamcommunity.com/profiles/76561198835243757/">
+    <img src="https://raw.githubusercontent.com/mantoku333/github-steam-card/main/steam.svg" width="100%" alt="Mantoku’s Steam profile · Level, games, achievements and average completion" />
+  </a>
+</p>
+
 ## 🛠️ **Tech Stack**
 
 <div align="center">
