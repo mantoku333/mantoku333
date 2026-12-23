@@ -26,13 +26,21 @@ else
 fi
 
 cp trophies.svg "$dest/trophies.svg"
+# Render the profile header from main and keep daily changes off main.
+if python3 scripts/uptime.py; then
+  cp header.svg "$dest/header.svg"
+  git -C "$dest" add -- header.svg
+else
+  echo "::error::Uptime render failed, keeping the last header"
+  exit 1
+fi
 cd "$dest"
 git add -- trophies.svg
 if git diff --cached --quiet; then
-  echo "Trophies unchanged."
+  echo "Profile images unchanged."
   exit 0
 fi
 git -c user.name='github-actions[bot]' \
     -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
-    commit -m 'Refresh GitHub Profile Trophy'
+    commit -m 'Refresh profile trophies and uptime'
 git push origin HEAD:refs/heads/trophies
