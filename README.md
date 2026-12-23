@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=150&section=header&animation=twinkling" />
+</div>
+
 <p align="center">
   <img src="./assets/header.svg" width="100%" alt="Mantoku · Game Programmer · HAL Osaka, Class of 2027 · Hyogo, Japan · C++ / C# · Unreal / Unity" />
 </p>
