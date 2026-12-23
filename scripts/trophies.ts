@@ -19,7 +19,7 @@ if (errors?.length || !data?.user) throw new Error(JSON.stringify(errors));
 const info = UserInfo.fromCombined(data.user);
 console.log("Distinct languages (upstream rules):", info.languageCount);
 // Use upstream ranking, icons, titles and progress bars. Hide unearned ranks.
-const card = new Card([], ["-" + RANK.UNKNOWN], -1, 1, 115, 8, 0, false, false);
+const card = new Card([], ["-" + RANK.UNKNOWN], -1, 1, 115, 8, 0, false, true);
 const svg = card.render(info, COLORS.darkhub);
 if (!svg.includes("<svg") || !svg.includes("<text") || svg.includes("NaN")) {
   throw new Error("Invalid trophy output");
