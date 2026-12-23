@@ -3,7 +3,7 @@
 </div>
 
 <p align="center">
-  <img src="./assets/header.svg?v=mantoku333" width="100%" alt="Mantoku · Game Programmer · HAL Osaka · Class of 2027 · Hyogo 🇯🇵 · C++ / C# · Unreal / Unity" />
+  <img src="https://raw.githubusercontent.com/mantoku333/mantoku333/refs/heads/main/assets/header.svg?v=a88581c" width="100%" alt="Mantoku · Game Programmer · HAL Osaka · Class of 2027 · Hyogo 🇯🇵 · C++ / C# · Unreal / Unity" />
 </p>
 
 <p align="center">
