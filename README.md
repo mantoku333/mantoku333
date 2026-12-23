@@ -1,10 +1,12 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=150&section=header&animation=twinkling" />
-</div>
+<p align="center">
+  <img src="./assets/header.svg" width="100%" alt="Mantoku · Game Programmer · HAL Osaka, Class of 2027 · Hyogo, Japan · C++ / C# · Unreal / Unity" />
+</p>
 
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=2800&pause=2000&color=A9FEF7&center=true&vCenter=true&width=600&lines=Hi+there!+I'm+Mantoku+%F0%9F%91%8B;Aspiring+Game+Programmer+%F0%9F%9A%80;Student+at+HAL+Osaka+%F0%9F%8E%93" alt="Typing SVG" />
-</div>
+<p align="center">
+  <a href="https://github.com/ryo-ma/github-profile-trophy">
+    <img src="https://raw.githubusercontent.com/mantoku333/mantoku333/trophies/trophies.svg" width="100%" alt="Mantoku’s GitHub Profile Trophies" />
+  </a>
+</p>
 
 ## 🌟 **About Me**
 
