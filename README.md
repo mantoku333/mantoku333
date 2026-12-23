@@ -12,22 +12,6 @@
   </a>
 </p>
 
-<div align="left">
-
-  <a href="mailto:mantoku714@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-
-  <a href="Googleドライブの共有リンクURL">
-    <img src="https://img.shields.io/badge/Google%20Drive-4285F4?style=for-the-badge&logo=googledrive&logoColor=white" alt="Google Drive" />
-  </a>
-
-  <a href="https://steamcommunity.com/profiles/76561198835243757/">
-    <img src="https://img.shields.io/badge/Steam-171a21?style=for-the-badge&logo=steam&logoColor=white" alt="Steam" />
-  </a>
-
-</div>
-
 ## 🛠️ **Tech Stack**
 
 <div align="center">
