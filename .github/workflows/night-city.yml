@@ -7,7 +7,6 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/night-city.yml'
-      - 'scripts/night_city.py'
 
 permissions:
   contents: write
@@ -18,14 +17,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 4
     steps:
-      - uses: actions/checkout@v4
-        with:
-          persist-credentials: false
-      - name: Render the last 30 days
-        env:
-          GH_TOKEN: ${{ github.token }}
-          PROFILE: ${{ github.repository_owner }}
-        run: python3 scripts/night_city.py
+      - name: Render contribution history and skyline
+        uses: mantoku333/github-night-city@4f2f8d2843cdd272624c3f4dba1af8957113ebb8
       - uses: actions/checkout@v4
         with:
           ref: night-city

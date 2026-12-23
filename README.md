@@ -41,11 +41,9 @@
 ## 📊 **GitHub Analytics**
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mantoku333&theme=transparent&border_radius=10&starting_year=2020" alt="readme streak stats" />
-</div>
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/mantoku333/mantoku333/night-city/night-city.svg" width="100%" alt="NIGHT CITY — Mantoku’s GitHub contributions over the last 30 days" />
+  <a href="https://github.com/mantoku333/github-night-city">
+    <img src="https://raw.githubusercontent.com/mantoku333/mantoku333/night-city/night-city.svg" width="100%" alt="Mantoku’s total contributions, current and longest streaks, and 30-day skyline" />
+  </a>
 </div>
 
 
