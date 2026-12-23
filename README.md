@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://raw.githubusercontent.com/mantoku333/mantoku333/refs/heads/trophies/trophies.svg" width="100%" alt="Mantoku’s GitHub Profile Trophies" />
+    <img src="https://raw.githubusercontent.com/mantoku333/mantoku333/refs/heads/trophies/trophies.svg?style=frameless" width="100%" alt="Mantoku’s GitHub Profile Trophies" />
   </a>
 </p>
 
