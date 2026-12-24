@@ -1,6 +1,7 @@
 import { queryUserAll } from "../upstream/src/Schemas/index.ts";
 import { UserInfo } from "../upstream/src/user_info.ts";
 import { Card } from "../upstream/src/card.ts";
+import { TrophyList } from "../upstream/src/trophy_list.ts";
 import { COLORS } from "../upstream/src/theme.ts";
 import { RANK } from "../upstream/src/utils.ts";
 
@@ -46,7 +47,14 @@ const info = {
 };
 console.log(snapshot ? "Public activity + private snapshot" : "Live activity");
 // Use upstream ranking, icons, titles and progress bars. Hide unearned ranks.
-const card = new Card([], ["-" + RANK.UNKNOWN], -1, 1, 115, 8, 0, false, true);
+const ranks = ["-" + RANK.UNKNOWN];
+const earned = new TrophyList(info);
+earned.filterByHidden();
+earned.filterByRanks(ranks);
+earned.sortByRank();
+const titles = earned.getArray.slice(0, 5).map(t => t.filterTitles[0]);
+if (!titles.length || titles.some(t => !t)) throw new Error("Missing trophy titles");
+const card = new Card(titles, ranks, -1, 1, 115, 8, 0, false, true);
 const svg = card.render(info, COLORS.darkhub);
 if (!svg.includes("<svg") || !svg.includes("<text") || svg.includes("NaN")) {
   throw new Error("Invalid trophy output");
